@@ -64,7 +64,7 @@ function formatSetupElapsed(startedAt, now) {
   return formatElapsed(now - started);
 }
 // The only project links the app opens, all official and public.
-const DOCS_URL = "https://runcontainer-7.github.io/9-runcontainer/";
+const DOCS_URL = "https://runcontainer-0.github.io/RunContainer-Docs/";
 const DISCORD_URL = "https://discord.gg/rvMjMZJykE";
 const YOUTUBE_URL = "https://www.youtube.com/@RunContainer";
 const GITHUB_URL = "https://github.com/RunContainer-7/runcontainer";

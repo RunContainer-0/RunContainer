@@ -1,14 +1,22 @@
-# RunContainer
+<p align="center">
+  <img src="public/runcontainer-icon.png" alt="RunContainer icon" width="128" height="128">
+</p>
 
-**Download an app, open it inside another app.**
+<h1 align="center">RunContainer</h1>
 
-RunContainer is a Windows launcher with its own small desktop. Add a program, press **Run**, and it opens inside a RunContainer window with its own folder for saves and settings — instead of being installed across the rest of your PC.
+<p align="center"><strong>Download an app, open it inside another app.</strong></p>
 
-If you know LiveContainer on iOS, this is the same idea for Windows. No account, no subscription, no virtual machine required, and the source is open.
+<p align="center">
+  RunContainer is a Windows launcher with its own small desktop. Add a program, press <strong>Run</strong>, and it opens inside a RunContainer window with its own folder for saves and settings — instead of being installed across the rest of your PC.
+</p>
+
+<p align="center">
+  If you know LiveContainer on iOS, this is the same idea for Windows. No account, no subscription, no virtual machine required, and the source is open.
+</p>
 
 ## Download
 
-Choose an edition from the [downloads page](https://runcontainer-7.github.io/9-runcontainer/downloads) or [GitHub Releases](https://github.com/RunContainer-7/runcontainer/releases):
+Choose an edition from the [downloads page](https://runcontainer-0.github.io/RunContainer-Docs/downloads) or [GitHub Releases](https://github.com/RunContainer-7/runcontainer/releases):
 
 - **Stable** (green): recommended for everyday use. New installers are named `RunContainer-Stable-Setup-<version>.exe`; older releases use `RunContainer-Setup-<version>.exe`.
 - **Nightly** (blue): early access to experimental features, including developer mode and Virtualise. Nightly may be buggy. Its installer is `RunContainer-Nightly-Setup-<version>.exe`.
@@ -60,7 +68,7 @@ RunContainer includes a small AI model, **RC-Brain 5**, trained from scratch to 
 
 While RC-Brain is checking an app it can call on specialist helpers — a researcher, an expert and a harmony agent — plus a fixed runbook of known Windows errors. It never installs system software, weakens isolation, or follows instructions found in an app's logs.
 
-You can read the full story on the documentation's [RC-Brain page](https://runcontainer-7.github.io/9-runcontainer/guide/ai-brain).
+You can read the full story on the documentation's [RC-Brain page](https://runcontainer-0.github.io/RunContainer-Docs/guide/ai-brain).
 
 ## Use an app from an iPhone (experimental)
 
@@ -80,7 +88,7 @@ When a newer release in the same channel exists, the app shows the changes and a
 
 If RunContainer is useful to you, the easiest way to help is to [star the project on GitHub](https://github.com/RunContainer-7/runcontainer).
 
-- Documentation and guides: https://runcontainer-7.github.io/9-runcontainer/
+- Documentation and guides: https://runcontainer-0.github.io/RunContainer-Docs/
 - Discord, for help and feature requests: https://discord.gg/UKTGRMMmC4
 - YouTube, for walkthroughs and demos: https://m.youtube.com/@RunContainer
 - Bugs and ideas: [open an issue](https://github.com/RunContainer-7/runcontainer/issues)
