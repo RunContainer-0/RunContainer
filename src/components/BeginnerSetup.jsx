@@ -18,7 +18,7 @@ import React, { useEffect, useMemo, useState } from "react";
 // in a shared place), the step says so instead of overselling the product.
 
 const GH_URL = "https://github.com/RunContainer-7/runcontainer";
-const DOCS_URL = "https://runcontainer-7.github.io/9-runcontainer/";
+const DOCS_URL = "https://runcontainer-0.github.io/RunContainer-Docs/";
 const DISCORD_URL = "https://discord.gg/rvMjMZJykE";
 const YOUTUBE_URL = "https://www.youtube.com/@RunContainer";
 

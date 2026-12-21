@@ -7080,7 +7080,7 @@ ipcMain.handle('vm-console-disconnect', async (_event, requested = {}) => {
 
 // Documented project links only (docs site, YouTube channel, Discord, source). The
 // renderer never gets to open an arbitrary URL: anything else is refused with a reason.
-const EXTERNAL_LINK_HOSTS = ['runcontainer-7.github.io', 'youtube.com', 'www.youtube.com', 'discord.gg', 'discord.com', 'github.com'];
+const EXTERNAL_LINK_HOSTS = ['runcontainer-0.github.io', 'youtube.com', 'www.youtube.com', 'discord.gg', 'discord.com', 'github.com'];
 ipcMain.handle('open-external-url', async (_event, url) => {
   let parsed = null;
   try {

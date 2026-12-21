@@ -22,7 +22,7 @@ const MAX_BYTES = 512 * 1024 * 1024;
 const TIMEOUT_MS = 120000;
 // Vendors regularly answer a scripted request differently from a browser; a plain,
 // honest user agent gets the same bytes a person would.
-const USER_AGENT = 'RunContainer-store-review/1.0 (+https://runcontainer-7.github.io/9-runcontainer/)';
+const USER_AGENT = 'RunContainer-store-review/1.0 (+https://runcontainer-0.github.io/RunContainer-Docs/)';
 
 function formatBytes(bytes) {
   if (!Number.isFinite(bytes)) return 'unknown';
